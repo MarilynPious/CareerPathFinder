@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="4.5">
+
+        <!-- Column 1: Skills (Matched) -->
+        <TextView
+            android:id="@+id/tvMatchedSkills"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Java"
+            android:textSize="12sp"
+            android:textColor="#008000"
+            android:padding="4dp"/>
+
+        <!-- Column 2: Match % -->
+        <TextView
+            android:id="@+id/tvJobMatch"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.8"
+            android:text="85%"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:padding="4dp"/>
+
+        <!-- Column 3: Job Title -->
+        <TextView
+            android:id="@+id/tvJobTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.2"
+            android:text="Software Engineer"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:padding="4dp"/>
+
+        <!-- Column 4: Courses -->
+        <TextView
+            android:id="@+id/tvCourses"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.5"
+            android:text="Udemy..."
+            android:textSize="10sp"
+            android:autoLink="web"
+            android:padding="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Hidden fields required by SimpleAdapter but not shown in table row -->
+    <TextView
+        android:id="@+id/tvJobDescription"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"/>
+    <TextView
+        android:id="@+id/tvMissingSkills"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"/>
+
+</LinearLayout>

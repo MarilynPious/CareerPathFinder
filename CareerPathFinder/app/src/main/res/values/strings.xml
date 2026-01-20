@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Career Path Finder</string>
+
+    <string name="skills_prompt">
+        Select your skills from the list below and tap "Find Jobs" to see suggested careers.
+    </string>
+
+    <string name="btn_find_jobs">Find Jobs</string>
+    <string name="btn_export">Export Plan</string>
+    <string name="job_suggestions">Job Suggestions</string>
+
+    <!-- Sample skills list (can be extended as needed) -->
+    <string-array name="skills_array">
+        <item>Java</item>
+        <item>Kotlin</item>
+        <item>Android Development</item>
+        <item>Data Structures</item>
+        <item>Algorithms</item>
+        <item>Python</item>
+        <item>Machine Learning</item>
+        <item>Deep Learning</item>
+        <item>SQL</item>
+        <item>NoSQL Databases</item>
+        <item>HTML</item>
+        <item>CSS</item>
+        <item>JavaScript</item>
+        <item>React</item>
+        <item>UI/UX Design</item>
+        <item>Project Management</item>
+        <item>Communication</item>
+        <item>Teamwork</item>
+        <item>Public Speaking</item>
+        <item>Cloud Computing</item>
+        <item>DevOps</item>
+        <item>Cybersecurity</item>
+        <item>Networking</item>
+        <item>Data Analysis</item>
+        <item>Statistics</item>
+        <item>Excel</item>
+        <item>Power BI</item>
+        <item>R Programming</item>
+        <item>Git</item>
+        <item>Problem Solving</item>
+        <item>Critical Thinking</item>
+        <item>Content Writing</item>
+        <item>Digital Marketing</item>
+        <item>SEO</item>
+        <item>Graphic Design</item>
+        <item>3D Modeling</item>
+        <item>Game Development</item>
+        <item>C++</item>
+        <item>C#</item>
+        <item>Embedded Systems</item>
+        <item>Robotics</item>
+        <item>Electronics</item>
+        <item>Mathematics</item>
+        <item>Accounting</item>
+        <item>Finance</item>
+        <item>Human Resources</item>
+        <item>Teaching</item>
+        <item>Research</item>
+        <item>Biology</item>
+        <item>Chemistry</item>
+        <item>Physics</item>
+        <item>Writing Reports</item>
+        <item>Time Management</item>
+    </string-array>
+</resources>
